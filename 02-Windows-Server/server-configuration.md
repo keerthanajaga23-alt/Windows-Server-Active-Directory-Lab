@@ -127,5 +127,3 @@ This part of the lab provided hands-on practice with:
 * Basic Windows infrastructure administration
 * Technical documentation
 
-nshot should show relevant server configuration without exposing passwords or other sensitive information.
-
