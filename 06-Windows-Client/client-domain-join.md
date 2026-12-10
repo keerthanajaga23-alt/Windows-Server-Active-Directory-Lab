@@ -66,8 +66,8 @@ After the restart, domain user accounts were used to test authentication.
 
 The following accounts were successfully used from the Windows 11 client:
 
-* `APEXTECH\arun.kumar`
-* `APEXTECH\priya.sharma`
+* `APEXTECH\Saravana.kumar`
+* `APEXTECH\Keerthi.jagath`
 * `APEXTECH\meena.raj`
 
 Successful authentication confirmed that the Windows 11 client was communicating correctly with the Active Directory domain controller.
